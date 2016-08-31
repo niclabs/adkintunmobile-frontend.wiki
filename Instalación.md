@@ -32,7 +32,7 @@ $ pip install -r requirements.txt
 
 Para poder realizar muchas operaciones geocodificación inversa se necesita instalar nominatim (Con muchas antenas se gasta la cuota de googlemaps).
 
-Las instrucciones de instalación se encuentran en la [wiki]( http://wiki.openstreetmap.org/wiki/Nominatim/Installation) de Nominatim .
+Las instrucciones de instalación se encuentran en la [wiki]( http://wiki.openstreetmap.org/wiki/Nominatim/Installation) de Nominatim. <br>
 Una vez instalado se debe descargar la [información geográfica de Chile](http://download.geofabrik.de/south-america/chile-latest.osm.pbf) y cargar con el comando:
 
 ```
@@ -50,8 +50,8 @@ $ sudo -u postgres psql
 # CREATE DATABASE visualization WITH OWNER <USUARIO>;
 ```
 
-Se debe modificar el archivo config.py con los datos recién creados y rellenar los campos de urls y de tokens:
-_Ejemplos_
+Se debe modificar el archivo config.py con los datos recién creados y el token que pide el servidor, además se debe escribir las urls de cada consulta: <br>
+_Ejemplo_
 Si la url para conseguir antenas es www.server.cl/antenna/id entonces:
 ```
     "server_url": "www.server.cl",
