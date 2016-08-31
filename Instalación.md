@@ -20,7 +20,7 @@ $ sudo apt-get install postgresql-server-dev-9.5
 Crear y activar el ambiente virtual:
 
 ```
-$ virtualenv -p [python 3 interpreter] venv  
+$ virtualenv -p python3 venv  
 $ . venv/bin/activate
 ```
 
@@ -30,32 +30,36 @@ Instalar todos los requisitos en el ambiente virtual:
 $ pip install -r requirements.txt
 ```
 
-Para poder realizar muchas operaciones geocodificación inversa se necesita instalar nominatim (Con muchas antenas se gasta la cuota de googlemaps)
+Para poder realizar muchas operaciones geocodificación inversa se necesita instalar nominatim (Con muchas antenas se gasta la cuota de googlemaps).
+
+Las instrucciones de instalación se encuentran en la [wiki]( http://wiki.openstreetmap.org/wiki/Nominatim/Installation) de Nominatim .
+Una vez instalado se debe descargar la [información geográfica de Chile](http://download.geofabrik.de/south-america/chile-latest.osm.pbf) y cargar con el comando:
 
 ```
-pip install -r requirements.txt
+$ ./utils/setup.php --osm-file chile-latest.osm.pbf --all [--osm2pgsql-cache 18000] 2>&1 | tee setup.log
 ```
-
-Database configuration
+ 
+Configuración de la Base de Datos
 ----------------------
-In postgres:
+En postgres:
 
 ```
 $ sudo -u postgres psql
-# CREATE ROLE <USER> WITH PASSWORD '<SECRET-KEY>';
-# ALTER ROLE <USER> WITH LOGIN SUPERUSER;
-# CREATE DATABASE adkintun WITH OWNER <USER>;
+# CREATE ROLE <USUARIO> WITH PASSWORD '<CONTRASEÑA>';
+# ALTER ROLE <USUARIO> WITH LOGIN SUPERUSER;
+# CREATE DATABASE visualization WITH OWNER <USUARIO>;
 ```
 
-If you also wish to run the tests:
-
+Se debe modificar el archivo config.py con los datos recién creados y rellenar los campos de urls y de tokens:
+_Ejemplos_
+Si la url para conseguir antenas es www.server.cl/antenna/id entonces:
 ```
-# CREATE ROLE user_test WITH PASSWORD 'password_test';
-# ALTER ROLE user_test WITH LOGIN SUPERUSER;
-# CREATE DATABASE adkintun_test WITH OWNER user_test;
+    "server_url": "www.server.cl",
+    "antenna_url" : "antenna",
 ```
 
-Then initiate and migrate the database:
+
+Crear e inicializar la base de datos:
 
 ```
 $ python manage.py db init
@@ -63,8 +67,7 @@ $ python manage.py db migrate
 $ python manage.py db upgrade
 ```
 
-At last, populate the database with Carrier Data, and an Admin User
-
+Poblar los datos del administrador y de los operadores:
 ```
 $ python manage.py populate
 ```
