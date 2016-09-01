@@ -18,4 +18,4 @@ El _start_date_ marca el inicio de un intervalo de funcionamiento, mientras que 
 
 Importación
 -----------------------
-Las funciones de importaciones existentes se encuentran en **app/importation/general_importation.py** y la función que incluye todas las importaciones mensuales en **app/importation/monthly_importation.py**, no se realiza importación mensual directa de las antenas, pero las encargadas de importar conteo de eventos gsm y medición de señales importan la antenna si ven que no existe ese **ID** en el sistema.
+Las funciones de importaciones genéricas se encuentran en **app/importation/general_importation.py** y el conjunto de importación mensual en **app/importation/monthly_importation.py**, no se realiza importación mensual directa de las antenas, pero  al importar GsmCount y GsmSignal se agregan las antenas si su _id_ no se encuentra en el sistema.
