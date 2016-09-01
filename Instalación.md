@@ -1,4 +1,4 @@
-Instalación y configuración
+Instalación de requisitos
 -----------------------
 
 Clonar proyecto:
@@ -50,15 +50,18 @@ $ sudo -u postgres psql
 # CREATE DATABASE visualization WITH OWNER <USUARIO>;
 ```
 
+Archivo de configuración
+-----------------------
 Se debe modificar el archivo config.py con los datos recién creados y el token que pide el servidor, además se debe escribir las urls de cada consulta: <br>
-_Ejemplo_
+_Ejemplo_ <br>
 Si la url para conseguir antenas es www.server.cl/antenna/id entonces:
 ```
     "server_url": "www.server.cl",
     "antenna_url" : "antenna",
 ```
 
-
+Inicializar y carga de datos
+-----------------------
 Crear e inicializar la base de datos:
 
 ```
