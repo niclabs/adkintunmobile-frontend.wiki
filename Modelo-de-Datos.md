@@ -1,1 +1,1 @@
-stub
+![Modelo de Datos](https://github.com/niclabs/adkintunmobile-frontend/blob/dev/ERDDiagram1.png)
