@@ -1,1 +1,1 @@
-![Modelo de Datos](https://github.com/niclabs/adkintunmobile-frontend/blob/4fc67ad0313655d4055a7952630bc98e090166e2/ERDDiagram1.png)
+![Modelo de Datos](https://github.com/niclabs/adkintunmobile-frontend/blob/dev/ERDiagram1.png)
