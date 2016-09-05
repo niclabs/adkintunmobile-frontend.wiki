@@ -74,3 +74,5 @@ Poblar los datos del administrador y de los operadores:
 ```
 $ python manage.py populate
 ```
+
+Para otros comandos útiles en la carga de datos, ver la lista de [Comandos](https://github.com/niclabs/adkintunmobile-frontend/wiki/Comandos)
