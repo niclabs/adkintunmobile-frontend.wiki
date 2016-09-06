@@ -1,5 +1,5 @@
 Los comandos se realizan con: `python manage.py <comando>`
-Están definidos en **manage_commands.py** y los más utiles son los siguientes:
+Están definidos en **manage_commands.py** y los más útiles son los siguientes:
 * **populate**: Carga al usuario administrador y a los operadores.
 * **populate_antennas**: Importa ascendientemente todas las antenas hasta llegar a una URL no existente.
 * **populate_regions**: Carga las regiones a la base de datos (Sin geoposición).
