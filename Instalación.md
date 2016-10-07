@@ -59,8 +59,14 @@ Si la url para conseguir antenas es www.server.cl/antenna/id entonces:
     "server_url": "www.server.cl",
     "antenna_url" : "antenna",
 ```
-Se deben definir la URLS para server_url, antenna_url, report_url, ranking_url, network_url y signal_url.
-Inicializar y carga de datos
+'''
+    "server_url": "",
+    "antenna_url" : "",
+    "report_url" : "",
+    "ranking_url" : "",
+    "network_url" : "",
+    "signal_url" : "",
+'''
 -----------------------
 Crear e inicializar la base de datos:
 
