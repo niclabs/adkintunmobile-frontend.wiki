@@ -20,7 +20,7 @@ $ sudo apt-get install postgresql-server-dev-9.5
 Crear y activar el ambiente virtual:
 
 ```
-$ virtualenv -p python3 venv  
+$ virtualenv -p python3.5 venv  
 $ . venv/bin/activate
 ```
 
