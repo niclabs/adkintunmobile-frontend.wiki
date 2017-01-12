@@ -29,7 +29,9 @@ Instalar todos los requisitos en el ambiente virtual:
 ```
 $ pip install -r requirements.txt
 ```
- 
+
+Recuerde que si usa Pycharm, en las configuraciones del proyecto, asigne el ambiente virtual creado para que no tenga problemas de dependencias.  
+
 Configuración de la Base de Datos
 ----------------------
 En postgres:
