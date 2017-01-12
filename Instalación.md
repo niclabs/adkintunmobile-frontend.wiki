@@ -29,15 +29,6 @@ Instalar todos los requisitos en el ambiente virtual:
 ```
 $ pip install -r requirements.txt
 ```
-
-Para poder realizar muchas operaciones geocodificación inversa se necesita instalar nominatim (Con muchas antenas se gasta la cuota de googlemaps).
-
-Las instrucciones de instalación se encuentran en la [wiki]( http://wiki.openstreetmap.org/wiki/Nominatim/Installation) de Nominatim. <br>
-Una vez instalado se debe descargar la [información geográfica de Chile](http://download.geofabrik.de/south-america/chile-latest.osm.pbf) y cargar con el comando:
-
-```
-$ ./utils/setup.php --osm-file chile-latest.osm.pbf --all [--osm2pgsql-cache 18000] 2>&1 | tee setup.log
-```
  
 Configuración de la Base de Datos
 ----------------------
