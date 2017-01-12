@@ -68,9 +68,16 @@ $ python manage.py db migrate
 $ python manage.py db upgrade
 ```
 
-Poblar los datos del administrador y de los operadores:
+El comando para poblar la base de datos con la lista de carriers, las regiones y las ciudades, es:
 ```
 $ python manage.py populate
 ```
+
+Se recomienda posteriormente aplicar el comando personalizado:
+```
+$ python manage.py generate_import_example
+```
+
+El cual le pedirá ingresar un año y un mes. Se recomienda ingresar el año 2016 y mes 12, así como año 2016 y mes 8, para poblar la base de datos con los reportes generados por adkintun mobile durante esas fechas.
 
 Para otros comandos útiles en la carga de datos, ver la lista de [Comandos](https://github.com/niclabs/adkintunmobile-frontend/wiki/Comandos)
