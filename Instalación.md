@@ -59,8 +59,16 @@ Las URLs son la siguientes:
     "network_url" : "reports",
     "signal_url" : "reports"
 ```
------------------------
+
+Inicialización del servidor
+----------------------
+Para inicializar el servidor, se debe usar el comando:
+```
+$ python manage.py runserver
+```
+
 Crear e inicializar la base de datos:
+-----------------------
 
 ```
 $ python manage.py db init
