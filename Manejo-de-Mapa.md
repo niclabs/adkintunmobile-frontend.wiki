@@ -10,6 +10,6 @@ Al pasar el mouse sobre una antena, se visualiza un gráfico a la derecha corres
 
 ![Imgur](http://i.imgur.com/xeNBTaG.png)
 
-**_Importante: _** El mapa tiene un zoom mínimo (4) a partir del cual no puede seguir alejándose. Aparte, tiene un _bounding_ centrado de acuerdo a los marcadores (antenas), por lo que si el usuario intenta desplazar el mapa hacia un lugar distinto, el mapa rebotará.  
+_**Importante:**_ El mapa tiene un zoom mínimo (4) a partir del cual no puede seguir alejándose. Aparte, tiene un _bounding_ centrado de acuerdo a los marcadores (antenas), por lo que si el usuario intenta desplazar el mapa hacia un lugar distinto, el mapa rebotará.  
 
  
