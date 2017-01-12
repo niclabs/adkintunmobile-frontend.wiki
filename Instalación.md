@@ -66,6 +66,7 @@ Para inicializar el servidor, se debe usar el comando:
 ```
 $ python manage.py runserver
 ```
+Se recomienda que si utiliza Pycharm, cree una configuración personalizada para este comando que será bastante recurrente (edit configurations) con el ambiente virtual creado anteriormente. Así, cada vez que se use run, reiniciará el servidor.
 
 Crear e inicializar la base de datos:
 -----------------------
