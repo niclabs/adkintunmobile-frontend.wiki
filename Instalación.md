@@ -52,12 +52,12 @@ Si la url para conseguir antenas es www.server.cl/antenna/id entonces:
 ```
 Las URLs son la siguientes:
 ```
-    "server_url": "",
-    "antenna_url" : "",
-    "report_url" : "",
-    "ranking_url" : "",
-    "network_url" : "",
-    "signal_url" : "",
+    "server_url": "http://dev.niclabs.cl",
+    "antenna_url" : "antenna",
+    "report_url" : "reports",
+    "ranking_url" : "reports",
+    "network_url" : "reports",
+    "signal_url" : "reports"
 ```
 -----------------------
 Crear e inicializar la base de datos:
