@@ -1,3 +1,13 @@
 El mapa usado en el frontend migró desde google maps a Leaflet [<http://leafletjs.com/>] la cual es una librería open source escrita en JavaScript, que sirve para interactuar con mapas. Actualmente el mapa de las antenas se ve de las siguiente forma:
 
 ![Imgur](http://i.imgur.com/cz7TKzU.png)
+
+Se puede visualizar que las antenas están agrupadas en forma de cluster. Cuando se le hace click al grupo ubicado en santiago, el mapa se acerca y muestra en el nuevo nivel de zoom, las nuevas clusterizaciones. Cuando se llega al nivel de zoom máximo, muestra las antenas directamente (Marcadores azules).
+
+![Imgur](http://i.imgur.com/PPxYcqD.png)
+
+Al pasar el mouse sobre una antena, se visualiza un gráfico a la derecha correspondiente a su información. Dicha información corresponde a la cantidad de eventos registrados para dicha antena, en una determinada red (2G, 3G, 4G u otras), en caso de no existir información mostrará el mensaje correspondiente.
+
+![Imgur](http://i.imgur.com/xeNBTaG.png)
+
+
