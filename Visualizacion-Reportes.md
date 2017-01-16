@@ -4,7 +4,7 @@ La cantidad de dispositivos y SIMS se visualizaron a través de gráficos de don
 
 ![](https://s27.postimg.org/qi2k8po1v/Dispositivos.png)
 
-![](https://s23.postimg.org/nf1vt0j0r/SIMS.png)
+![](https://s23.postimg.org/tjto3dyln/SIMS.png)
 
 Al pasar el mouse sobre las distintas secciones del gráfico se muestra el nombre del carrier junto con su respectiva cifra.
 
