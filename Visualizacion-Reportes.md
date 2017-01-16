@@ -2,7 +2,7 @@ La visualización se hizo a través de gráficos creados con C3.js la cual es un
 
 La cantidad de dispositivos y SIMS se visualizaron a través de gráficos de dona.
 
-[![Dispositivos.png](https://s27.postimg.org/qi2k8po1v/Dispositivos.png)](https://postimg.org/image/4vnjrophb/)
+![](https://s27.postimg.org/qi2k8po1v/Dispositivos.png)](https://postimg.org/image/4vnjrophb/)
 
 [![SIMS.png](https://s23.postimg.org/nf1vt0j0r/SIMS.png)](https://postimg.org/image/ohc2bk1tz/)
 
