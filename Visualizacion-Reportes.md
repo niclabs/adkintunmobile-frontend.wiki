@@ -8,7 +8,7 @@ La cantidad de dispositivos y SIMS se visualizaron a través de gráficos de don
 
 Al pasar el mouse sobre las distintas secciones del gráfico se muestra el nombre del carrier junto con su respectiva cifra.
 
-![](https://www.dropbox.com/s/c69bthpucawqyt9/Dispositivos2.png?dl=0)
+![](https://s30.postimg.org/41bwasfu9/Dispositivos2.png)
 
 Para el número de mediciones y señales promedio por carrier se utilizaron gráficos de barra horizontal, al pasar el mouse sobre las distintas barras del gráfico se muestra el nombre del carrier junto con su respectiva cifra.
 
