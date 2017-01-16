@@ -2,9 +2,9 @@ La visualización se hizo a través de gráficos creados con C3.js la cual es un
 
 La cantidad de dispositivos y SIMS se visualizaron a través de gráficos de dona.
 
-![](https://s27.postimg.org/qi2k8po1v/Dispositivos.png)]
+![](https://s27.postimg.org/qi2k8po1v/Dispositivos.png)
 
-![](https://s23.postimg.org/nf1vt0j0r/SIMS.png)]
+![](https://s23.postimg.org/nf1vt0j0r/SIMS.png)
 
 Al pasar el mouse sobre las distintas secciones del gráfico se muestra el nombre del carrier junto con su respectiva cifra.
 
@@ -18,7 +18,7 @@ Para el número de mediciones y señales promedio por carrier se utilizaron grá
 
 Para visualizar la distribución de señales por cada carrier en los distintos tipos de red (2G, 3G, 4G u otras), se utilizó un gráfico horizontal de barras agrupadas, al pasar el mouse sobre cada sección del gráfico se muestra el nombre de las redes junto con sus respectivas cifras.
 
-[![DistrSeñalesCarrier3.png](https://s24.postimg.org/3rj9fbur9/Distr_Se_ales_Carrier3.png)](https://postimg.org/image/czbhw11td/)
+![](https://s24.postimg.org/3rj9fbur9/Distr_Se_ales_Carrier3.png)
 
 En caso de no haber información se mostrará el mensaje correspondiente.
 
