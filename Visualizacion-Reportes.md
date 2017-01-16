@@ -4,7 +4,7 @@ La cantidad de dispositivos y SIMS se visualizaron a través de gráficos de don
 
 [![Dispositivos.png](https://s27.postimg.org/qi2k8po1v/Dispositivos.png)](https://postimg.org/image/4vnjrophb/)
 
-![](https://www.dropbox.com/s/vs63rn0vnpapjn0/SIMS.png?dl=0)
+[![SIMS.png](https://s23.postimg.org/nf1vt0j0r/SIMS.png)](https://postimg.org/image/ohc2bk1tz/)
 
 Al pasar el mouse sobre las distintas secciones del gráfico se muestra el nombre del carrier junto con su respectiva cifra.
 
@@ -18,7 +18,7 @@ Para el número de mediciones y señales promedio por carrier se utilizaron grá
 
 Para visualizar la distribución de señales por cada carrier en los distintos tipos de red (2G, 3G, 4G u otras), se utilizó un gráfico horizontal de barras agrupadas, al pasar el mouse sobre cada sección del gráfico se muestra el nombre de las redes junto con sus respectivas cifras.
 
-![](https://photos-1.dropbox.com/t/2/AAA7oEy4Kn8SGVQ0bAz2AT8sdi9AEReuzrSHvVNAoVcLMQ/12/288957305/png/32x32/1/_/1/2/DistrSe%C3%B1alesCarrier3.png/EPHaj5cCGOShAiACKAI/ZVBKq9PC-PMjNBCPlh4nL1g7FOnBOajhcIHHKNdApZo?size=2048x1536&size_mode=3)
+[![DistrSeñalesCarrier3.png](https://s24.postimg.org/3rj9fbur9/Distr_Se_ales_Carrier3.png)](https://postimg.org/image/czbhw11td/)
 
 En caso de no haber información se mostrará el mensaje correspondiente.
 
