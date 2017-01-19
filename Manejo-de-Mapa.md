@@ -10,7 +10,7 @@ Al pasar el mouse sobre un cluster, se visualiza un popup con la cantidad de ant
 
 ![Imgur](http://i.imgur.com/klZkWK8.png)
 
-Al pasar el mouse sobre una antena, se visualiza también un popup señalando el operador a la cual pertenece, así como la cantidad de eventos registrados. A la derecha se muestra su información corresponde a la cantidad de eventos registrados para dicha antena, en una determinada red (2G, 3G, 4G u otras), en caso de no existir información mostrará el mensaje correspondiente.
+Al pasar el mouse sobre una antena (Marcadores azules), se visualiza también un popup señalando el operador a la cual pertenece, así como la cantidad de eventos registrados. A la derecha se muestra su información corresponde a la cantidad de eventos registrados para dicha antena, en una determinada red (2G, 3G, 4G u otras), en caso de no existir información mostrará el mensaje correspondiente.
 
 ![Imgur](http://i.imgur.com/DsbAfKA.png)
 
