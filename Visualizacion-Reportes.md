@@ -18,6 +18,6 @@ Para el número de mediciones y señales promedio por carrier se utilizaron grá
 
 Para visualizar la distribución de señales por cada carrier en los distintos tipos de red (2G, 3G, 4G u otras) se utilizó un gráfico horizontal de barras agrupadas en escala logarítmica, al pasar el mouse sobre cada sección del gráfico se muestra el nombre de las redes junto con sus respectivas cifras.
 
-![](https://s24.postimg.org/3nc2pia39/Distr_Se_ales_Carrier4.png)
+![](https://s24.postimg.org/9ku515l45/eventos_Carrier2.png)
 
 En caso de no haber información se mostrará el mensaje correspondiente.
