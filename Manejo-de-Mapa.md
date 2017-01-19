@@ -8,11 +8,11 @@ Se puede visualizar que las antenas están agrupadas en forma de cluster. Cuando
 
 Al pasar el mouse sobre un cluster, se visualiza un popup con la cantidad de antenas correspondientes a cada uno de los operadores, y a la derecha un gráfico que muestra el porcentaje del total que ocupa cada uno. Por ejemplo, al pasar el mouse por el cluster de santiago, notamos que entel tiene superioridad en cantidad de antenas con un 38%, seguido de movistar con un 35.4%.
 
-![Imgur](http://i.imgur.com/nah881x.png)
+![Imgur](http://i.imgur.com/t3u3ZR6.png)
 
-Al pasar el mouse sobre una antena, se visualiza un gráfico a la derecha correspondiente a su información. Dicha información corresponde a la cantidad de eventos registrados para dicha antena, en una determinada red (2G, 3G, 4G u otras), en caso de no existir información mostrará el mensaje correspondiente.
+Al pasar el mouse sobre una antena, se visualiza también un popup señalando el operador a la cual pertenece, así como la cantidad de eventos registrados. A la derecha se muestra su información corresponde a la cantidad de eventos registrados para dicha antena, en una determinada red (2G, 3G, 4G u otras), en caso de no existir información mostrará el mensaje correspondiente.
 
-![Imgur](http://i.imgur.com/xeNBTaG.png)
+![Imgur](http://i.imgur.com/DsbAfKA.png)
 
 _**Importante:**_ El mapa tiene un zoom mínimo (4) a partir del cual no puede seguir alejándose. Aparte, tiene un _bounding_ centrado de acuerdo a los marcadores (antenas), por lo que si el usuario intenta desplazar el mapa hacia un lugar distinto, el mapa rebotará.  
 
