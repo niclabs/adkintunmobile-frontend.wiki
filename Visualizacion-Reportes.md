@@ -2,9 +2,9 @@ La visualización se hizo a través de gráficos creados con C3.js la cual es un
 
 La cantidad de dispositivos y SIMS se visualizaron a través de gráficos de dona.
 
-![](https://s27.postimg.org/qi2k8po1v/Dispositivos.png)
+![](https://s30.postimg.org/blbmz5ntd/Dispositivos3.png)
 
-![](https://s23.postimg.org/tjto3dyln/SIMS.png)
+![](https://s30.postimg.org/uf8f5lcch/esims2.png)
 
 Al pasar el mouse sobre las distintas secciones del gráfico se muestra el nombre del carrier junto con su respectiva cifra.
 
