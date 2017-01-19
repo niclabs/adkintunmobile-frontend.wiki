@@ -11,7 +11,7 @@ Al pasar el mouse sobre las distintas secciones del gráfico se muestra el nombr
 Para el número de mediciones y intensidad de señal por carrier se utilizaron gráficos de barra horizontal, al pasar el mouse sobre las distintas barras del gráfico se muestra el nombre del carrier junto con su respectiva cifra.
 
 #### Mediciones
-![](https://s27.postimg.org/5g34pc483/mediciones5.png)
+![](https://s30.postimg.org/n186clxsx/mediciones5.png)
 
 #### Intensidad de Señal
 
