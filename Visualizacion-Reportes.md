@@ -19,6 +19,6 @@ Para el número de mediciones y intensidad de señal recibida por carrier se uti
 
 Para visualizar los eventos registrados por cada carrier en los distintos tipos de red (2G, 3G, 4G u otras) se utilizó un gráfico horizontal de barras agrupadas en escala logarítmica, al pasar el mouse sobre cada sección del gráfico se muestra el nombre de las redes junto con sus respectivas cifras.
 
-![](https://s29.postimg.org/dopljjdqf/eventos4.png)
+![](https://s24.postimg.org/yaxjhjvyd/eventos5.png)
 
 En caso de no haber información se mostrará el mensaje correspondiente.
