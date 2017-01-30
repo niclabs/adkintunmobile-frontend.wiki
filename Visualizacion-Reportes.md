@@ -8,17 +8,17 @@ Al pasar el mouse sobre las distintas secciones del gráfico se muestra el nombr
 
 ![](https://s29.postimg.org/5yjf2o5zb/sims6.png)
 
-Para el número de mediciones y intensidad de señal por carrier se utilizaron gráficos de barra horizontal, al pasar el mouse sobre las distintas barras del gráfico se muestra el nombre del carrier junto con su respectiva cifra.
+Para el número de mediciones y intensidad de señal recibida por carrier se utilizaron gráficos de barra horizontal, al pasar el mouse sobre las distintas barras del gráfico se muestra el nombre del carrier junto con su respectiva cifra.
 
 #### Mediciones
 ![](https://s30.postimg.org/n186clxsx/mediciones5.png)
 
-#### Intensidad de Señal
+#### Intensidad de señal recibida
 
-![](https://s23.postimg.org/xkqbbftaz/intensidad.png)
+![](https://s28.postimg.org/45qzgtznh/intensidad2.png)
 
 Para visualizar los eventos registrados por cada carrier en los distintos tipos de red (2G, 3G, 4G u otras) se utilizó un gráfico horizontal de barras agrupadas en escala logarítmica, al pasar el mouse sobre cada sección del gráfico se muestra el nombre de las redes junto con sus respectivas cifras.
 
-![](https://s23.postimg.org/ricit0snf/eventos.png)
+![](https://s29.postimg.org/dopljjdqf/eventos4.png)
 
 En caso de no haber información se mostrará el mensaje correspondiente.
